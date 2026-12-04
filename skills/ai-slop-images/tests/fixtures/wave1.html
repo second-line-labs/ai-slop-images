@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture: first-wave defaults</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: Inter, sans-serif; background: #ffffff; color: #1f2937; }
+  .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); text-align: center; padding: 24px; position: relative; overflow: hidden; }
+  .orb { position: absolute; width: 400px; height: 400px; border-radius: 50%; background: #a855f7; filter: blur(80px); opacity: .5; top: -100px; left: -100px; }
+  .nav { backdrop-filter: blur(12px); background: rgba(255,255,255,.1); border-radius: 16px; padding: 24px; position: relative; color: #fff; }
+  .badge { display: inline-block; border-radius: 9999px; padding: 6px 14px; background: rgba(255,255,255,.2); font-size: 11px; color: #fff; position: relative; margin-top: 24px; }
+  h1 { font-size: 56px; color: #fff; position: relative; }
+  h1 span { background: linear-gradient(90deg, #f472b6, #60a5fa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p { color: #e0e7ff; position: relative; }
+  .btn { display: inline-block; background: #6366f1; color: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); position: relative; text-decoration: none; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 24px; text-align: center; }
+  .card { background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-left: 4px solid #6366f1; }
+  .card .icon { width: 48px; height: 48px; border-radius: 16px; background: #eef2ff; margin: 0 auto; line-height: 48px; }
+  .stat { box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 16px; padding: 24px; }
+  a { color: #6366f1; }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div class="orb"></div>
+    <div class="nav">Flowly</div>
+    <span class="badge">✨ AI-powered</span>
+    <h1>Build faster. <span>Ship smarter.</span></h1>
+    <p>Unlock your team's potential and elevate every workflow.</p>
+    <a class="btn" href="#start">Get Started →</a>
+  </section>
+  <section class="grid">
+    <div class="card"><div class="icon">🚀</div><h3>Fast</h3><p>Empower your team to move 10× faster.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Secure</h3><p>Trusted by 10,000+ users.</p></div>
+    <div class="card"><div class="icon">⚡</div><h3>Simple</h3><p>Leverage one tool for everything.</p><a href="#more">Learn More</a></div>
+  </section>
+</body>
+</html>

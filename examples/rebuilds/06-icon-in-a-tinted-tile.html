@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>After: icon in a tinted tile on every card</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Corbel", "Candara", sans-serif;
+    font-synthesis: none;
+    font-variant-numeric: lining-nums;
+    background: #F2F4F6;
+    color: #17202B;
+    display: flex; gap: 84px; padding: 118px 80px 0 80px;
+  }
+  .lead { width: 330px; flex: none; }
+  .lead h2 { font-size: 60px; line-height: 1.02; font-weight: 700; letter-spacing: -0.01em; }
+  .lead p { font-size: 21px; line-height: 1.45; margin-top: 28px; color: #3C4856; }
+  .list { flex: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; row-gap: 40px; align-content: start; padding-top: 10px; }
+  .list h3 { font-size: 25px; font-weight: 700; }
+  .list p { font-size: 19px; line-height: 1.42; margin-top: 6px; color: #3C4856; }
+  /* Names on the real page are replaced by stand-in letters and blurred. */
+  .redacted { filter: blur(0.2em); }
+</style>
+</head>
+<body data-fonts="Corbel">
+<div class="lead">
+  <h2>All the features you need</h2>
+  <p><span class="redacted">Nnnnnnn.nnn</span> combines powerful tooling with incredible ease of use to help you create stunning web applications.</p>
+</div>
+<div class="list">
+  <div><h3>AI-Powered Design</h3><p>Let our AI suggest optimal layouts, color schemes, and content based on your preferences.</p></div>
+  <div><h3>Full Code Access</h3><p>Export clean, well-structured code that you can host anywhere.</p></div>
+  <div><h3>Drag &amp; Drop Builder</h3><p>Intuitively build your site with our easy-to-use drag and drop interface.</p></div>
+  <div><h3>Custom Components</h3><p>Create and save your own reusable components for future projects.</p></div>
+  <div><h3>Responsive by Default</h3><p>Every component is fully responsive and looks great on all devices.</p></div>
+  <div><h3>Secure Authentication</h3><p>Built-in user authentication with multiple login options.</p></div>
+  <div><h3>Custom Styling</h3><p>Easily customize colors, fonts, and spacing to match your brand identity.</p></div>
+  <div><h3>Optimized Performance</h3><p>Lightning-fast loading times with automatic optimization.</p></div>
+</div>
+</body>
+</html>

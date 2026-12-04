@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>After: gradient-filled text</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Lucida Sans", "Lucida Sans Unicode", sans-serif;
+    font-synthesis: none;
+    background: #F1F4F8;
+    color: #10294A;
+  }
+  nav {
+    height: 64px; display: flex; align-items: center; gap: 22px;
+    padding: 0 80px; font-size: 15px;
+  }
+  .logo { font-weight: 600; font-size: 19px; }
+  .what { color: #4C6079; margin-right: auto; }
+  .start { background: #1F55C7; color: #FFFFFF; font-weight: 600; padding: 10px 18px; }
+  main { display: flex; gap: 84px; padding: 124px 80px 0 80px; }
+  .lead { width: 640px; flex: none; }
+  h1 { font-size: 66px; line-height: 1.08; letter-spacing: -0.02em; font-weight: 600; }
+  .sub { font-size: 20px; line-height: 1.55; margin-top: 34px; width: 600px; color: #2B4263; }
+  .finds { padding-top: 12px; }
+  .finds h2 { font-size: 20px; font-weight: 600; margin-bottom: 30px; }
+  .finds li { list-style: none; font-size: 18px; line-height: 1.5; margin-bottom: 26px; padding-left: 22px; position: relative; }
+  .finds li::before { content: ""; position: absolute; left: 0; top: 10px; width: 7px; height: 7px; background: #10294A; }
+  .finds b { font-weight: 600; }
+  /* Names on the real page are replaced by stand-in letters and blurred. */
+  .redacted { filter: blur(0.2em); }
+</style>
+</head>
+<body data-fonts="Lucida Sans">
+<nav>
+  <span class="logo"><span class="redacted">nNnnnNnnn NN</span></span>
+  <span class="what">AI customer demand intelligence</span>
+  <span>Sign In</span>
+  <span class="start">Get Started</span>
+</nav>
+<main>
+  <div class="lead">
+    <h1>See Where Demand<br>Is Emerging<br>Before You Spend<br>on Outbound</h1>
+    <p class="sub"><span class="redacted">nNnnnNnnn NN</span> surfaces real customer problems &amp; buying intent across Reddit, X, and LinkedIn, so you engage buyers who are already raising their hands.</p>
+  </div>
+  <div class="finds">
+    <h2>Paste your website. We'll discover:</h2>
+    <ul>
+      <li>Where your ideal customers are expressing pain right now</li>
+      <li>Who has buying intent and is ready to act</li>
+      <li>Real conversations scored by <b>Problem + Intent + Buying + Timing</b></li>
+      <li>Ranked opportunities with recommended next actions</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

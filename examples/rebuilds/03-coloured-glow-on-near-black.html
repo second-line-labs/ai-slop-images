@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>After: coloured glow on near-black</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Tw Cen MT", "Century Gothic", sans-serif;
+    font-synthesis: none;
+    background: #0F362D;
+    color: #EEF4F0;
+  }
+  nav {
+    height: 64px; display: flex; align-items: center; gap: 36px;
+    padding: 0 88px; font-size: 19px; border-bottom: 1px solid #2E6557;
+  }
+  .logo { font-weight: 700; font-size: 24px; margin-right: auto; }
+  .start { border: 1px solid #EEF4F0; padding: 7px 16px; }
+  main { display: flex; gap: 80px; padding: 84px 88px 0 88px; }
+  .lead { width: 720px; flex: none; }
+  h1 { font-size: 88px; line-height: 0.98; font-weight: 700; }
+  .sub { font-size: 25px; line-height: 1.36; margin-top: 32px; width: 640px; color: #C5D8CF; }
+  .actions { margin-top: 40px; display: flex; align-items: center; gap: 36px; font-size: 22px; }
+  .primary { background: #F2C230; color: #1B2A12; font-weight: 700; padding: 14px 30px; }
+  .second { text-decoration: underline; text-underline-offset: 6px; }
+  .models { margin-top: 34px; font-size: 18px; color: #9DBBAF; }
+  .tools { flex: 1; margin-top: 14px; background: #154338; border: 1px solid #2E6557; align-self: flex-start; }
+  .tools div { padding: 30px 30px; font-size: 32px; font-weight: 700; border-bottom: 1px solid #2E6557; }
+  .tools div:last-child { border-bottom: 0; }
+  /* Names on the real page are replaced by stand-in letters and blurred. */
+  .redacted { filter: blur(0.2em); }
+</style>
+</head>
+<body data-fonts="Tw Cen MT">
+<nav>
+  <span class="logo"><span class="redacted">NN Nnnnnn</span></span>
+  <span>Features</span>
+  <span>How it Works</span>
+  <span>Pricing</span>
+  <span>FAQ</span>
+  <span>Login</span>
+  <span class="start">Start Free</span>
+</nav>
+<main>
+  <div class="lead">
+    <h1>Create, Chat, Imagine, and Generate with One AI Platform</h1>
+    <p class="sub"><span class="redacted">NN Nnnnnn</span> brings chat, image generation, and video creation into one premium workspace. Powered by the world's best AI models, accessible to everyone.</p>
+    <div class="actions">
+      <span class="primary">Start Free</span>
+      <span class="second">Buy Plan on WhatsApp</span>
+    </div>
+    <p class="models">Powered by Google Gemini &amp; GPT-5</p>
+  </div>
+  <div class="tools">
+    <div>Chat</div>
+    <div>Image generation</div>
+    <div>Video creation</div>
+  </div>
+</main>
+</body>
+</html>

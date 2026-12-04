@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#F4F1EA"/>
+  <text x="80" y="120" font-family="JetBrains Mono, monospace" font-size="20" letter-spacing="4" fill="#111111">FIELD NOTES · VOLUME ONE · 2026</text>
+  <line x1="80" y1="150" x2="1120" y2="150" stroke="#111111" stroke-width="1"/>
+  <text x="80" y="420" font-family="Instrument Serif, serif" font-size="150" fill="#111111">A quieter way<tspan x="80" dy="160" font-style="italic" fill="#D97757">to keep notes</tspan></text>
+  <line x1="80" y1="680" x2="1120" y2="680" stroke="#111111" stroke-width="1"/>
+  <text x="80" y="740" font-family="JetBrains Mono, monospace" font-size="20" letter-spacing="4" fill="#111111">CAPTURE</text>
+  <line x1="80" y1="770" x2="1120" y2="770" stroke="#111111" stroke-width="1"/>
+  <text x="80" y="830" font-family="JetBrains Mono, monospace" font-size="20" letter-spacing="4" fill="#111111">ARRANGE</text>
+  <line x1="80" y1="860" x2="1120" y2="860" stroke="#111111" stroke-width="1"/>
+  <rect x="80" y="940" width="320" height="80" rx="40" fill="#111111"/>
+  <text x="120" y="990" font-family="JetBrains Mono, monospace" font-size="22" fill="#F4F1EA">START NOW →</text>
+</svg>

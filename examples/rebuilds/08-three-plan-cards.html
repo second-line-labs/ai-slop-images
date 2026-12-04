@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>After: three plan cards</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Century Schoolbook", "Century", serif;
+    font-synthesis: none;
+    background: #F4F5F7;
+    color: #161616;
+    padding: 62px 88px 0 88px;
+  }
+  h2 { font-size: 58px; line-height: 1; font-weight: 700; }
+  .sub { font-size: 21px; margin-top: 16px; color: #3A3A38; }
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .heads { margin-top: 44px; }
+  .heads > div { padding: 0 24px 22px 18px; }
+  .note { height: 24px; font-size: 16px; font-weight: 700; }
+  .heads h3 { font-size: 32px; font-weight: 700; margin-top: 4px; }
+  .heads p { font-size: 17px; line-height: 1.4; margin-top: 8px; height: 48px; color: #3A3A38; }
+  .price { font-size: 46px; font-weight: 700; margin-top: 14px; }
+  .price small { font-size: 19px; font-weight: 400; color: #3A3A38; }
+  /* The table is ruled like a music staff: five lines, four spaces, one bar per plan. */
+  .staff { border-left: 2px solid #161616; }
+  .bar { border-right: 2px solid #161616; position: relative; }
+  .bar div { height: 50px; border-top: 2px solid #161616; display: flex; align-items: center; padding-left: 18px; font-size: 19px; }
+  .bar div:last-child { border-bottom: 2px solid #161616; }
+  .bar:last-child { border-right-width: 7px; }
+  .bar:last-child::after { content: ""; position: absolute; right: 5px; top: 0; bottom: 0; width: 2px; background: #161616; }
+  .go { margin-top: 28px; }
+  .go > div { padding-left: 18px; }
+  .go span { display: inline-block; font-size: 19px; font-weight: 700; padding: 12px 26px; border: 2px solid #161616; }
+  .go .main { background: #161616; color: #F4F5F7; }
+  /* Names on the real page are replaced by stand-in letters and blurred. */
+  .redacted { filter: blur(0.2em); }
+</style>
+</head>
+<body data-fonts="Century Schoolbook">
+<h2>Tuned to your scale.</h2>
+<p class="sub">Start free. Upgrade when you need more voices in the room.</p>
+<div class="three heads">
+  <div>
+    <div class="note"></div>
+    <h3>Solo</h3>
+    <p>For independent musicians and self-directed learners.</p>
+    <div class="price">$9.99 <small>/mo</small></div>
+  </div>
+  <div>
+    <div class="note">Most popular</div>
+    <h3>Studio</h3>
+    <p>For private teachers and small ensembles.</p>
+    <div class="price">$29.99 <small>/mo</small></div>
+  </div>
+  <div>
+    <div class="note"></div>
+    <h3>Institution</h3>
+    <p>Conservatories, universities and music schools.</p>
+    <div class="price">Custom</div>
+  </div>
+</div>
+<div class="three staff">
+  <div class="bar">
+    <div><span class="redacted">Nnnnnnnnnn</span> conductor</div>
+    <div>Unlimited scans</div>
+    <div>10 hrs of playthroughs</div>
+    <div>MuseScore export</div>
+  </div>
+  <div class="bar">
+    <div>Everything in Solo</div>
+    <div>Up to 25 students</div>
+    <div>Assignments + grading</div>
+    <div>Recording auto-feedback</div>
+  </div>
+  <div class="bar">
+    <div>Unlimited students</div>
+    <div>SSO + LMS sync</div>
+    <div>Custom rubrics</div>
+    <div>Dedicated success manager</div>
+  </div>
+</div>
+<div class="three go">
+  <div><span>Get started</span></div>
+  <div><span class="main">Get started</span></div>
+  <div><span>Get started</span></div>
+</div>
+</body>
+</html>
